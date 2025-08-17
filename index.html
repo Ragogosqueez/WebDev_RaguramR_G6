@@ -1,0 +1,151 @@
+<html>
+  <head>
+    <style>
+	  body{
+		background-color:yellow;
+	  }
+      .container {
+        display: grid;
+        grid-template-areas:
+          "header header"
+          "menu content"
+          "footer footer";
+        grid-template-columns: 1fr 3fr;
+        gap: 5px;
+        background-color: red;
+        padding: 5px;
+      }
+
+      .container > div {
+        background-color: orange;
+        padding: 10px;
+      }
+
+      .header {
+        grid-area: header;
+        text-align: center;
+      }
+
+      .menu {
+        grid-area: menu;
+      }
+
+      .content {
+        grid-area: content;
+      }
+
+      .inner-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        padding: 20px;
+        background-color: red;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+      }
+
+      .item {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100px;
+        background-color: orange;
+        border: 1px solid #bbb;
+        border-radius: 4px;
+      }
+
+      .footer {
+        grid-area: footer;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 style="text-align: center; color:red;">My Favorite Hobby</h1>
+    <h2>Math</h2>
+    <h4>
+      Hi! I am Raguram and Math is my favorite hobby and subject because there are so many theories and formulas, like π(pi), e, Circumference/Diameter=Pi, and more. I love math competitions because I get to solve hard problems. And did you know math is used in everyday life, when you pay for the groceries, how many miles left to get to your friend's house, and many more than what you think. So I want to show you some very cool things that will blow your mind.
+    </h4>
+
+    <div class="container">
+      <div class="header">
+        <h2>Math</h2>
+      </div>
+
+      <div class="menu">
+        <h2>Tricks</h2>
+        <ul>
+          <li>
+            To find the Day of the week for any given date: Like Jul/1/2013 which is a Monday. Most people don't remember what day of the week they were born on. So if you are one of those people, try this method.
+            <a href="https://artofmemory.com/blog/how-to-calculate-the-day-of-the-week/">How to find the Day of the Week for any given day.</a>
+          </li>
+          <li>
+            Reciting Digits of Pi: Try reciting the digits in groups of 10 — 3.(1415926535)(897932384)... 
+            <a href="http://www.math.com/tables/constants/pi.htm">How to Recite Pi</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="content">
+        <div class="inner-container">
+          <div class="item">
+		    <h1>Calculating Day of the week for any given day</h1>
+		    <iframe 
+              width="200" 
+              height="100" 
+              src="https://www.youtube.com/embed/xQMAQKpdehI" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+          </div>
+          <div class="item">
+		    <h1>Reciting 1000 digits of Pi</h1>
+		    <iframe 
+              width="200" 
+              height="100" 
+              src="https://www.youtube.com/embed/LhNqesLKzbk" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+		  </div>
+          <div class="item">
+			<h1>Video of me and my awards</h1>
+			<iframe 
+              width="200" 
+              height="100" 
+              src="https://www.youtube.com/embed/Vufuuou64qw" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+		  </div>
+          <div class="item">
+			<h2>My other Piano and Karate Hobbies</h2>
+			<iframe 
+              width="200" 
+              height="100" 
+              src="https://www.youtube.com/embed/tuZZ29Lxhjs" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+			<br>
+			<iframe 
+              width="200" 
+              height="100" 
+              src="https://www.youtube.com/embed/rOTGT8-oehs" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+		  </div>
+        </div>
+      </div>
+
+      <div class="footer">
+        <h1 style="text-align: center;">Thanks for visiting! Keep solving and stay curious!!!</h1>
+      </div>
+    </div>
+  </body>
+</html>
